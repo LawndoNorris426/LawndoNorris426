@@ -4,7 +4,7 @@
 <p align="center"> <img width="100" height="104,5" alt="indir" src="https://github.com/user-attachments/assets/bfb7831f-4731-4691-b28b-70510b47cf61" /> 
  <details>
 <summary>𝐁𝐚𝐬𝐢𝐜𝐬 𝐚𝐛𝐭 𝐦𝐞</summary>
- Sometimes I overthink everything, even unintentionally, and because of this, I can be a bit introverted at times. Please forgive me and don’t be harsh or rude to me because of this behavior; I’m very sensitive about these matters. my mood swings a lot recently, so please dont take my unexpected moodswings personally!!! and I am highly sensitive and insecure person most of the time so please iwec! (check sp for more abt me!)
+ Im playing pt from my laptop... so i might slow reply, disconnect often, might make misclick too much and might take some time to use expressions! pls forgive me 😔 and please don't mind my grammar/spelling mistakes... Sometimes I overthink everything, even unintentionally, and because of this, I can be a bit introverted at times. Please forgive me and don’t be harsh or rude to me because of this behavior; I’m very sensitive about these matters. my mood swings a lot recently, so please dont take my unexpected moodswings personally!!! and I am highly sensitive and insecure person most of the time so please iwec! (check sp for more abt me!)
 </details>
   <details> 
     <summary>ＤＮＩ</summary>
@@ -19,8 +19,7 @@
    <summary>𝐓𝐡𝐞 𝐞𝐦𝐨𝐣ı𝐞𝐬 𝐈 𝐮𝐬𝐞/𝐌𝐞𝐚𝐧𝐢𝐧𝐠𝐬</summary>
  📕/📚/📖--> Studying/reading(slowreply) - 💤(sleeping in game)/🌙--> Afk/busy(slow/noreply) - 🎨/🖌️--> Drawing/painting(slow/noreply)   (I'll uptade the rest later🙏🏼🙏🏼)
    </details>
-
-<p align="center"> Im playing pt from my laptop... so i might slow reply, disconnect often, might make misclick too much and might take some time to use expressions! pls forgive me 😔 and please don't mind my grammar/spelling mistakes...
+ 
 <p align="center"> <img width="440" height="368" alt="#rossifumi  #valentinorossi #rossi46  #valentinorossi46 #valentinorossi46fans #vr46 #vr46fans #vr46ridersacademy #46 #46rossi" src="https://github.com/user-attachments/assets/6c61d515-b49a-49ca-8939-9f80456f0867" />
  <p align="center"> <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31hqw6i54yfhrl77ynuni2fwtaau&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31hqw6i54yfhrl77ynuni2fwtaau&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=dark">
