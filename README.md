@@ -1,4 +1,3 @@
-<p align="center"> <img width="640" height="100" alt="willy page" src="https://github.com/user-attachments/assets/71134481-8784-4c82-9571-5cafb8a62c44" />
 <p align="center"> I am really unaware about problematic peoples so if you see me with some1 problematic please tell me!!
 <p align="center"> <img src="https://hitcount.dev/p/StarNelli1226/Alienelli%20/README.md.svg?label=Bite+Counts&labelColor=18b99f&countColor=012b30" alt="Hit Counter">
 <p align="center"> <img width="100" height="104,5" alt="indir" src="https://github.com/user-attachments/assets/bfb7831f-4731-4691-b28b-70510b47cf61" /> 
