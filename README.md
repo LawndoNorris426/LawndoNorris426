@@ -19,8 +19,9 @@
    <summary>𝐓𝐡𝐞 𝐞𝐦𝐨𝐣ı𝐞𝐬 𝐈 𝐮𝐬𝐞/𝐌𝐞𝐚𝐧𝐢𝐧𝐠𝐬</summary>
  📕/📚/📖--> Studying/reading(slowreply) - 💤(sleeping in game)/🌙--> Afk/busy(slow/noreply) - 🎨/🖌️--> Drawing/painting(slow/noreply)   (I'll uptade the rest later🙏🏼🙏🏼)
    </details>
- 
+<p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Edu+VIC+WA+NT+Hand&duration=2500&pause=400&color=F7953E&vCenter=true&width=435&lines=It's+Friday+again;Then+Saturday%2C+Sunday%2C+what%3F;It's+Friday+again;Then+Saturday%2C+Sunday%2C+what%3F" alt="Typing SVG" /></a>
 <p align="center"> <img width="440" height="368" alt="#rossifumi  #valentinorossi #rossi46  #valentinorossi46 #valentinorossi46fans #vr46 #vr46fans #vr46ridersacademy #46 #46rossi" src="https://github.com/user-attachments/assets/6c61d515-b49a-49ca-8939-9f80456f0867" />
+<p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Edu+VIC+WA+NT+Hand&duration=5500&pause=1500&color=F7953E&vCenter=true&width=435&lines=Skrrrt!" alt="Typing SVG" /></a>
  <p align="center"> <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31hqw6i54yfhrl77ynuni2fwtaau&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31hqw6i54yfhrl77ynuni2fwtaau&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=dark">
   </a>
