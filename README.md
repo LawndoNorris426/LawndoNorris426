@@ -18,6 +18,7 @@
    <summary>𝐓𝐡𝐞 𝐞𝐦𝐨𝐣ı𝐞𝐬 𝐈 𝐮𝐬𝐞/𝐌𝐞𝐚𝐧𝐢𝐧𝐠𝐬</summary>
  📕/📚/📖--> Studying/reading(slowreply) - 💤(sleeping in game)/🌙--> Afk/busy(slow/noreply) - 🎨/🖌️--> Drawing/painting(slow/noreply)   (I'll uptade the rest later🙏🏼🙏🏼)
    </details>
+ <p align="center"> (scroll to the end fot the links)
 <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Edu+VIC+WA+NT+Hand&size=29&duration=3003&pause=400&color=6F0000DF&vCenter=true&width=435&lines=But+he's+my+man%2C+we're+hand+in+hand%2C;To+hell+and+back%2C;And+I'll+love+him+like+nobody+else+can%2C;He's+my+man%2C+I've+been+damned%2C;No%2C+nobody+has+to+understand%2C;Me+and+my+man..." alt="Typing SVG" /></a>
 <p align="center"> <img width="440" height="368" alt="#rossifumi  #valentinorossi #rossi46  #valentinorossi46 #valentinorossi46fans #vr46 #vr46fans #vr46ridersacademy #46 #46rossi" src="https://github.com/user-attachments/assets/6c61d515-b49a-49ca-8939-9f80456f0867" />
 <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Edu+VIC+WA+NT+Hand&duration=5500&pause=1500&color=F7953E&vCenter=true&width=435&lines=Skrrrt!" alt="Typing SVG" /></a>
@@ -28,3 +29,8 @@
 </p>
 <p align="center"> <img width="512" height="100" alt="ererererer" src="https://github.com/user-attachments/assets/82e344a1-5a53-4098-ab44-445e0203f547" />
 <p align="center"> <img width="512" height="100" alt="yesyes" src="https://github.com/user-attachments/assets/cdac66d8-8ac6-4316-905b-49cddbadda5b" />
+<p align="center"> https://sharky.atabook.org/
+<p align="center"> https://lanonorris426.straw.page
+<p align="center"> https://colormytree.me/2026/01M7T9EQ42HBPMG40TK4K3QYJ7
+<p align="center"> https://en.pronouns.page/@Selilei
+ <p align="center"> https://open.spotify.com/playlist/5RyhGVSW2xdySgHxrJgZnP?si=a64097a043744cd4
