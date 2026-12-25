@@ -31,6 +31,5 @@
 <p align="center"> <img width="512" height="100" alt="yesyes" src="https://github.com/user-attachments/assets/cdac66d8-8ac6-4316-905b-49cddbadda5b" />
 <p align="center"> https://sharky.atabook.org/
 <p align="center"> https://lanonorris426.straw.page
-<p align="center"> https://colormytree.me/2026/01M7T9EQ42HBPMG40TK4K3QYJ7
 <p align="center"> https://en.pronouns.page/@Selilei
  <p align="center"> https://open.spotify.com/playlist/5RyhGVSW2xdySgHxrJgZnP?si=a64097a043744cd4
