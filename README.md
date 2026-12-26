@@ -3,7 +3,7 @@
 <p align="center"> <img width="100" height="104,5" alt="indir" src="https://github.com/user-attachments/assets/bfb7831f-4731-4691-b28b-70510b47cf61" /> 
  <details>
 <summary>𝐁𝐚𝐬𝐢𝐜𝐬 𝐚𝐛𝐭 𝐦𝐞</summary>
- Im playing pt from my laptop... so i might slow reply, disconnect often, might make misclick too much and might take some time to use expressions! pls forgive me 😔 and please don't mind my grammar/spelling mistakes... Sometimes I overthink everything, even unintentionally, and because of this, I can be a bit introverted at times. Please forgive me and don’t be harsh or rude to me because of this behavior; I’m very sensitive about these matters. my mood swings a lot recently, so please dont take my unexpected moodswings personally!!! and I am highly sensitive and insecure person most of the time so please iwec! (check sp for more abt me!)
+ Im playing pt from my laptop... so i might slow reply, disconnect often, might make misclick too much and might take some time to use expressions! pls forgive me 😔 and please don't mind my grammar/spelling mistakes... Sometimes I overthink everything, even unintentionally, and because of this, I can be a bit introverted at times. Please forgive me and don’t be harsh or rude to me because of this behavior; I’m very sensitive about these matters. my mood swings a lot recently, so please dont take my unexpected moodswings personally!!! and I am highly sensitive and insecure person (about my self-worth and being replaced) most of the time so please iwec! (check sp for more abt me!)
 </details>
   <details> 
     <summary>ＤＮＩ</summary>
